@@ -4,6 +4,52 @@ entries:
   - annotations:
       artifacthub.io/category: security
       artifacthub.io/changes: |
+        - kind: changed
+          description: Bump BrowserBox image to 21.1.0 (home-seeding).
+      artifacthub.io/images: |
+        - name: browserbox
+          image: ghcr.io/browserbox/browserbox:21.1.0@sha256:92c6dd23370cb0a86d5d85eff79a548b9a8243859c4f09ffd1cce975ea9081e2
+      artifacthub.io/license: Commercial (BYOL)
+      artifacthub.io/links: |
+        - name: BrowserBox Evaluation (BYOL)
+          url: https://browserbox.io/go/cat-helm?to=evaluate
+        - name: DOSAYGO Terms
+          url: https://dosaygo.com/terms.txt
+        - name: BrowserBox License
+          url: https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
+        - name: Source and Releases
+          url: https://github.com/BrowserBox/BrowserBox
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 21.1.0
+    created: "2026-12-08T04:33:44.452915-04:00"
+    description: Remote browser isolation (RBI) you host yourself -- commercial BYOL
+      Chromium streamed to any device.
+    digest: e763cd92d0212fad2ce27d25ce0ad6667ba34a112ea5aa3718b37cfb2581e0a3
+    home: https://browserbox.io/go/cat-helm?to=evaluate
+    icon: https://browserbox.io/logo.svg
+    keywords:
+    - browser
+    - remote-browser-isolation
+    - rbi
+    - security
+    - chromium
+    - byol
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - email: sales@dosaygo.com
+      name: DOSAYGO
+      url: https://browserbox.io/go/cat-helm?to=evaluate
+    name: browserbox
+    sources:
+    - https://github.com/BrowserBox/BrowserBox
+    type: application
+    urls:
+    - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.1.tgz
+    version: 0.1.1
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/changes: |
         - kind: added
           description: Initial BYOL Helm chart for BrowserBox 21.0.3.
       artifacthub.io/images: |
@@ -22,7 +68,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 21.0.3
-    created: "2026-12-07T10:58:46.358391-04:00"
+    created: "2026-12-08T04:33:44.452062-04:00"
     description: Remote browser isolation (RBI) you host yourself -- commercial BYOL
       Chromium streamed to any device.
     digest: ff8209287c3dc7ae4bd23adac9ee102f73d2346391ee2144e771742df0a81dbb
@@ -47,4 +93,4 @@ entries:
     urls:
     - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-07T10:58:46.333738-04:00"
+generated: "2026-12-08T04:33:44.428563-04:00"
