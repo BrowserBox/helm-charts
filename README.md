@@ -2,7 +2,7 @@
 
 Helm repository for the BrowserBox chart: remote browser isolation (RBI) you host yourself. Chromium sessions run inside your own cluster and stream only pixels, audio, document previews and DevTools views to the user's device.
 
-BrowserBox is commercial software. The chart installs the official container image pinned by digest (`ghcr.io/browserbox/browserbox:21.1.0`), and the pod does not start without your own licence key. You must also set `acceptAgreement=true` after reading the terms linked from the chart README.
+BrowserBox is commercial software. The chart installs the official container image pinned by digest (`ghcr.io/browserbox/browserbox:21.1.1`), and the pod does not start without your own licence key. You must also set `acceptAgreement=true` after reading the terms linked from the chart README.
 
 Organisations can request an evaluation here: https://browserbox.io/go/cat-helm?to=evaluate
 
