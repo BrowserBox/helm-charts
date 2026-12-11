@@ -1,8 +1,8 @@
 # BrowserBox Helm charts
 
-Helm repository for the BrowserBox chart: remote browser isolation (RBI) you host yourself. Chromium sessions run inside your own cluster and stream only pixels, audio, document previews and DevTools views to the user's device.
+**Deploying the Helm chart and need a key?** [**Get your product key**](https://browserbox.io/go/gh-helm-charts-readme-key?to=truenas). The pod will not start without one. A commercial license is $119/seat/year. To try it first: $20/seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain.
 
-**Deploying the Helm chart and need a key?** The pod will not start without one. A commercial license is $119/seat/year. To try it first: $20/seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain. [**Get your product key**](https://browserbox.io/go/gh-helm-charts-readme-key?to=truenas)
+Helm repository for the BrowserBox chart: remote browser isolation (RBI) you host yourself. Chromium sessions run inside your own cluster and stream only pixels, audio, document previews and DevTools views to the user's device.
 
 The chart installs the official container image pinned by digest (`ghcr.io/browserbox/browserbox:21.1.2`). Set `acceptAgreement=true` after reading the terms linked from the chart README.
 
