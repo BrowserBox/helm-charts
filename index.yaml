@@ -5,6 +5,52 @@ entries:
       artifacthub.io/category: security
       artifacthub.io/changes: |
         - kind: changed
+          description: Route /go/cat-helm links to /evaluate.
+      artifacthub.io/images: |
+        - name: browserbox
+          image: ghcr.io/browserbox/browserbox:21.1.2@sha256:b115f1dee7a9b3339f097deddafa562f801c8fc336df0c467aab0db7bab0f337
+      artifacthub.io/license: Commercial (BYOL)
+      artifacthub.io/links: |
+        - name: BrowserBox Evaluation (BYOL)
+          url: https://browserbox.io/go/cat-helm?to=evaluate
+        - name: DOSAYGO Terms
+          url: https://dosaygo.com/terms.txt
+        - name: BrowserBox License
+          url: https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
+        - name: Source and Releases
+          url: https://github.com/BrowserBox/BrowserBox
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 21.1.2
+    created: "2026-12-12T18:15:11.280833-04:00"
+    description: Remote browser isolation (RBI) you host yourself -- commercial BYOL
+      Chromium streamed to any device.
+    digest: d11fa3cf051e39d5072371dbabea41bbc17744bd0cdbcd1148d72a24594bc4d8
+    home: https://browserbox.io/go/cat-helm?to=evaluate
+    icon: https://browserbox.io/logo.svg
+    keywords:
+    - browser
+    - remote-browser-isolation
+    - rbi
+    - security
+    - chromium
+    - byol
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - email: sales@dosaygo.com
+      name: DOSAYGO
+      url: https://browserbox.io/go/cat-helm?to=evaluate
+    name: browserbox
+    sources:
+    - https://github.com/BrowserBox/BrowserBox
+    type: application
+    urls:
+    - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.5.tgz
+    version: 0.1.5
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/changes: |
+        - kind: changed
           description: Route license links to the self-hosted key guide.
       artifacthub.io/images: |
         - name: browserbox
@@ -231,4 +277,4 @@ entries:
     urls:
     - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-10T14:27:34.222905-04:00"
+generated: "2026-12-12T18:15:11.279523-04:00"
