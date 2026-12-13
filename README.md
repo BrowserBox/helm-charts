@@ -1,6 +1,10 @@
 # BrowserBox Helm charts
 
-**Deploying the Helm chart and need a key?** [**Get your product key**](https://browserbox.io/go/gh-helm-charts-readme-key?to=truenas). The pod will not start without one. A commercial license is $119/seat/year. To try it first: $20/seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain.
+**Deploying the Helm chart and need a key?** [**Get your product key**](https://browserbox.io/go/gh-helm-charts-readme-key?to=truenas). The pod will not start without a valid license key. A commercial license is $119/seat/year. Evaluation options on `browserbox.io/evaluate`:
+
+- Free 14-day validated-organization evaluation via work email (reviewed, up to 2 concurrent sessions, no payment details).
+- $5 14-day company-domain instant evaluation (2 concurrent sessions) with a $5 promo code toward a commercial license.
+- $20/seat 7-day paid evaluation with any email, refunded after a commercial license payment clears (otherwise all sales are final).
 
 Helm repository for the BrowserBox chart: remote browser isolation (RBI) you host yourself. Chromium sessions run inside your own cluster and stream only pixels, audio, document previews and DevTools views to the user's device.
 
