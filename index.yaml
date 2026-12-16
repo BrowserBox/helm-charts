@@ -5,6 +5,52 @@ entries:
       artifacthub.io/category: security
       artifacthub.io/changes: |
         - kind: changed
+          description: README adds the helm repo add step, a TLS example and a seccomp section for clusters that enforce a profile.
+      artifacthub.io/images: |
+        - name: browserbox
+          image: ghcr.io/browserbox/browserbox:21.1.2@sha256:b115f1dee7a9b3339f097deddafa562f801c8fc336df0c467aab0db7bab0f337
+      artifacthub.io/license: Commercial (BYOL)
+      artifacthub.io/links: |
+        - name: BrowserBox Evaluation (BYOL)
+          url: https://browserbox.io/go/cat-helm?to=evaluate
+        - name: DOSAYGO Terms
+          url: https://dosaygo.com/terms.txt
+        - name: BrowserBox License
+          url: https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
+        - name: Source and Releases
+          url: https://github.com/BrowserBox/BrowserBox
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 21.1.2
+    created: "2026-12-16T13:33:03.694555-04:00"
+    description: Remote browser isolation (RBI) you host yourself -- commercial BYOL
+      Chromium streamed to any device.
+    digest: e05962963a2b5288b51336a3486b6bb1a47ef8919846faf658bf40b951a1c975
+    home: https://browserbox.io/go/cat-helm?to=evaluate
+    icon: https://browserbox.io/logo.svg
+    keywords:
+    - browser
+    - remote-browser-isolation
+    - rbi
+    - security
+    - chromium
+    - byol
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - email: sales@dosaygo.com
+      name: DOSAYGO
+      url: https://browserbox.io/go/cat-helm?to=evaluate
+    name: browserbox
+    sources:
+    - https://github.com/BrowserBox/BrowserBox
+    type: application
+    urls:
+    - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.6.tgz
+    version: 0.1.6
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/changes: |
+        - kind: changed
           description: Route /go/cat-helm links to /evaluate.
       artifacthub.io/images: |
         - name: browserbox
