@@ -8,7 +8,7 @@
 
 Helm repository for the BrowserBox chart: remote browser isolation (RBI) you host yourself. Chromium sessions run inside your own cluster and stream only pixels, audio, document previews and DevTools views to the user's device.
 
-The chart installs the official container image pinned by digest (`ghcr.io/browserbox/browserbox:21.1.2`). Set `acceptAgreement=true` after reading the terms linked from the chart README.
+The chart installs the official container image pinned by digest (`ghcr.io/browserbox/browserbox:21.1.9`). Set `acceptAgreement=true` after reading the terms linked from the chart README.
 
 ## Install
 

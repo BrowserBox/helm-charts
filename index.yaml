@@ -5,6 +5,52 @@ entries:
       artifacthub.io/category: security
       artifacthub.io/changes: |
         - kind: changed
+          description: Image moves to BrowserBox 21.1.9. Versions below 21.1.9 cannot start a session after 2026-12-25 07:52:13 UTC.
+      artifacthub.io/images: |
+        - name: browserbox
+          image: ghcr.io/browserbox/browserbox:21.1.9@sha256:8289b0fd747e4108b55c324d6d6c0d35a1743a83926688e4f2040ad7a11dac92
+      artifacthub.io/license: Commercial (BYOL)
+      artifacthub.io/links: |
+        - name: BrowserBox Evaluation (BYOL)
+          url: https://browserbox.io/go/cat-helm?to=evaluate
+        - name: DOSAYGO Terms
+          url: https://dosaygo.com/terms.txt
+        - name: BrowserBox License
+          url: https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
+        - name: Source and Releases
+          url: https://github.com/BrowserBox/BrowserBox
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 21.1.9
+    created: "2026-12-20T01:04:09.262295-04:00"
+    description: Remote browser isolation (RBI) you host yourself -- commercial BYOL
+      Chromium streamed to any device.
+    digest: 03affa9d9498a36572844b817b752f4a6fdf78f819b53215be5949f748615151
+    home: https://browserbox.io/go/cat-helm?to=evaluate
+    icon: https://browserbox.io/logo.svg
+    keywords:
+    - browser
+    - remote-browser-isolation
+    - rbi
+    - security
+    - chromium
+    - byol
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - email: sales@dosaygo.com
+      name: DOSAYGO
+      url: https://browserbox.io/go/cat-helm?to=evaluate
+    name: browserbox
+    sources:
+    - https://github.com/BrowserBox/BrowserBox
+    type: application
+    urls:
+    - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.9.tgz
+    version: 0.1.9
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/changes: |
+        - kind: changed
           description: Image moves to BrowserBox 21.1.4; the 46-character host name check is removed because we measured 47 and 60 character names starting and serving a page on 21.1.4.
       artifacthub.io/images: |
         - name: browserbox
@@ -415,4 +461,4 @@ entries:
     urls:
     - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-12T18:15:11.279523-04:00"
+generated: "2026-12-20T01:04:09.261394-04:00"
