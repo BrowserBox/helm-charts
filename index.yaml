@@ -5,6 +5,52 @@ entries:
       artifacthub.io/category: security
       artifacthub.io/changes: |
         - kind: changed
+          description: Image moves to BrowserBox 21.1.11: audio now works on a custom domain. Versions below 21.1.9 cannot start a session after 2026-12-25 07:52:13 UTC.
+      artifacthub.io/images: |
+        - name: browserbox
+          image: ghcr.io/browserbox/browserbox:21.1.11@sha256:a8633c583095c104ba36498c1e17426a00ee7c7f506d345ab1044e0bb7af812e
+      artifacthub.io/license: Commercial (BYOL)
+      artifacthub.io/links: |
+        - name: BrowserBox Evaluation (BYOL)
+          url: https://browserbox.io/go/cat-helm?to=evaluate
+        - name: DOSAYGO Terms
+          url: https://dosaygo.com/terms.txt
+        - name: BrowserBox License
+          url: https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
+        - name: Source and Releases
+          url: https://github.com/BrowserBox/BrowserBox
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 21.1.11
+    created: "2026-12-22T22:30:16.485885-04:00"
+    description: Remote browser isolation (RBI) you host yourself -- commercial BYOL
+      Chromium streamed to any device.
+    digest: 2d1075e591962e06606b1b98bcf4be7c57de3aced17bce4722557273717332a5
+    home: https://browserbox.io/go/cat-helm?to=evaluate
+    icon: https://browserbox.io/logo.svg
+    keywords:
+    - browser
+    - remote-browser-isolation
+    - rbi
+    - security
+    - chromium
+    - byol
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - email: sales@dosaygo.com
+      name: DOSAYGO
+      url: https://browserbox.io/go/cat-helm?to=evaluate
+    name: browserbox
+    sources:
+    - https://github.com/BrowserBox/BrowserBox
+    type: application
+    urls:
+    - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.11.tgz
+    version: 0.1.11
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/changes: |
+        - kind: changed
           description: Image moves to BrowserBox 21.1.10 (more resilient TLS certificate renewal, blocked SVG/favicon focus fix, improved background-tab CDP handling). Versions below 21.1.9 cannot start a session after 2026-12-25 07:52:13 UTC.
       artifacthub.io/images: |
         - name: browserbox
@@ -507,4 +553,4 @@ entries:
     urls:
     - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-20T18:59:11.469803-04:00"
+generated: "2026-12-22T22:30:16.485193-04:00"
