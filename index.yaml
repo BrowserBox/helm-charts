@@ -5,6 +5,52 @@ entries:
       artifacthub.io/category: security
       artifacthub.io/changes: |
         - kind: changed
+          description: "Image moves to BrowserBox 21.2.1: audio now works on a custom domain. Versions below 21.1.9 cannot start a session after 2026-12-25 07:52:13 UTC."
+      artifacthub.io/images: |
+        - name: browserbox
+          image: ghcr.io/browserbox/browserbox:21.2.1@sha256:385fa3a261f06fb613d2d774cbe0bdc605b26a5c57c99dfdc2b0bfe60dfb2108
+      artifacthub.io/license: Commercial (BYOL)
+      artifacthub.io/links: |
+        - name: BrowserBox Evaluation (BYOL)
+          url: https://browserbox.io/go/cat-helm?to=evaluate
+        - name: DOSAYGO Terms
+          url: https://dosaygo.com/terms.txt
+        - name: BrowserBox License
+          url: https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
+        - name: Source and Releases
+          url: https://github.com/BrowserBox/BrowserBox
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 21.2.1
+    created: "2026-12-24T03:25:52.001251-04:00"
+    description: Remote browser isolation (RBI) you host yourself -- commercial BYOL
+      Chromium streamed to any device.
+    digest: fa0b06df2f761ba57974f2fea38ce5db258772d95f0f973cb6d92717e325d248
+    home: https://browserbox.io/go/cat-helm?to=evaluate
+    icon: https://browserbox.io/logo.svg
+    keywords:
+    - browser
+    - remote-browser-isolation
+    - rbi
+    - security
+    - chromium
+    - byol
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - email: sales@dosaygo.com
+      name: DOSAYGO
+      url: https://browserbox.io/go/cat-helm?to=evaluate
+    name: browserbox
+    sources:
+    - https://github.com/BrowserBox/BrowserBox
+    type: application
+    urls:
+    - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.13.tgz
+    version: 0.1.13
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/changes: |
+        - kind: changed
           description: "Image moves to BrowserBox 21.1.11: audio now works on a custom domain. Versions below 21.1.9 cannot start a session after 2026-12-25 07:52:13 UTC."
       artifacthub.io/images: |
         - name: browserbox
@@ -599,4 +645,4 @@ entries:
     urls:
     - https://browserbox.github.io/helm-charts/charts/browserbox-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-22T23:49:44.270158-04:00"
+generated: "2026-12-24T03:25:52.000408-04:00"
